@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ying Zhen! 👋
 
-<!--
-**ggyzinfinity-07/ggyzinfinity-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (Data Science) Undergraduate at Monash University Malaysia.
 
-Here are some ideas to get you started:
+Interested in Artificial Intelligence, Machine Learning, Data Science and AI Agent Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### Monash 3D Campus Navigation System
+**Organisation:** Jombina  
+**Role:** Technical Team Member  
+**Technologies:** HTML, CSS, JavaScript, MapLibre GL JS, GeoJSON
+
+- Contributed to the development of an interactive 3D campus navigation platform for Monash University Malaysia.
+- Worked on campus map visualisation and navigation features.
+
+🔗 [GitHub Repository](https://github.com/jombina/naung/tree/campus-frontend)
+🌐 [Live Demo](https://jombina.github.io/naung/)
+
+## 🛠️ Technologies & Tools
+- Programming: C++, Python, JavaScript
+- Tools: Git, GitHub, VS Code
+- Interests: AI, Machine Learning, Data Science
+
+## 📫 Connect with me
+- LinkedIn: [Goh Ying Zhen](https://www.linkedin.com/in/goh-ying-zhen-936066426/)
